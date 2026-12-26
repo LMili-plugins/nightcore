@@ -1,0 +1,10 @@
+{
+  "id": "nightexpress.nightcore",
+  "name": "nightcore",
+  "version": "${project.version}",
+  "publisher": "NightExpress",
+  "type": "plugin",
+  "mainClass": "su.nightexpress.nightcore.NightCore",
+  "dependencies": [],
+  "trust": "LOCAL"
+}

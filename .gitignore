@@ -1,0 +1,7 @@
+.gradle
+.vscode
+**/build/*
+!src/**/build/*
+**/target/*
+!src/**/target/*
+**/pom.xml.versionsBackup
